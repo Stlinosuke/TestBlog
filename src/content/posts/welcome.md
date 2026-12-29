@@ -8,9 +8,10 @@ category: 随笔
 tags:
   - 随笔
 draft: false
-math: true
 abbrlink: welcome
+updatedDate: '2026-12-30 00:56:26'
 cover: /img/lake.webp
+math: true
 ---
 
 ## 从这一页开始
@@ -26,3 +27,5 @@ E = mc^2
 $$
 
 准备好以后，保存文章。也可以把它设为草稿，让它不显示在站点上。
+
+难得打磨了那么久的工具，现在却不知道写啥，怪怪的(
