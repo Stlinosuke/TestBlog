@@ -1,5 +1,5 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  output: 'static',
+  base: '/TestBlog/',  site: 'https://stlinosuke.github.io/TestBlog',  output: 'static',
 });
