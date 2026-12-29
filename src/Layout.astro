@@ -1,0 +1,20 @@
+---
+import site from './site.config';
+import './styles/blog.css';
+const { title, description } = Astro.props;
+const home = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title ? title + ' · ' + site.name : site.name}</title>
+    <meta name="description" content={description || site.description} />
+  </head>
+  <body>
+    <nav><a href={home}>{site.name}</a><a href={home + '#friends'}>友链</a></nav>
+    <main><slot /></main>
+    <footer><span>© {new Date().getFullYear()} {site.author}</span><a href={home}>返回首页 ↑</a></footer>
+  </body>
+</html>
